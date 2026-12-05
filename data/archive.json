@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-11-13T17:37:34.949Z",
   "current": {
-    "checkedAt": "2026-12-05T15:21:39.246Z",
+    "checkedAt": "2026-12-05T16:22:03.423Z",
     "sources": [
       {
         "sourceId": "business",
@@ -9,7 +9,7 @@
       },
       {
         "sourceId": "consumer",
-        "ok": false
+        "ok": true
       },
       {
         "sourceId": "azure",
@@ -31,36 +31,8 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
         "upstreamId": "c07eb1a6-9b09-40fc-aa33-91b8638fb931",
-        "updatedAt": "2026-12-05T15:21:00.1714587+00:00",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
-        "sourceUrl": "https://status.cloud.microsoft/"
-      },
-      {
-        "key": "azure:azure",
-        "sourceId": "azure",
-        "name": "Azure",
-        "subtitle": "Cloud infrastructure",
-        "state": "clear",
-        "reportedStatus": "Available",
-        "title": "null",
-        "message": "No Azure issues detected at this time. For more details, please visit the link below.",
-        "upstreamId": null,
-        "updatedAt": "2026-12-05T15:21:00.7012123+00:00",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
-        "sourceUrl": "https://status.cloud.microsoft/"
-      },
-      {
-        "key": "power:ppac",
-        "sourceId": "power",
-        "name": "Power Platform",
-        "subtitle": "Power Apps & Dynamics 365",
-        "state": "clear",
-        "reportedStatus": "Available",
-        "title": "",
-        "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
-        "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-05T15:21:00.1631128+00:00",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
+        "updatedAt": "2026-12-05T16:22:00.6729116+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -73,8 +45,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997629+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977611+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -87,8 +59,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997638+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977624+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -101,8 +73,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.099764+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977625+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -115,8 +87,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.099764+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977626+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -129,8 +101,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997641+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977626+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -143,8 +115,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997642+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977627+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -157,8 +129,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997643+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977628+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -171,8 +143,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997643+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977628+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -185,8 +157,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997644+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977629+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -199,14 +171,42 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T14:22:00.0997645+00:00",
-        "checkedAt": "2026-12-05T14:22:02.740Z",
+        "updatedAt": "2026-12-05T16:22:00.1977629+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "azure:azure",
+        "sourceId": "azure",
+        "name": "Azure",
+        "subtitle": "Cloud infrastructure",
+        "state": "clear",
+        "reportedStatus": "Available",
+        "title": "null",
+        "message": "No Azure issues detected at this time. For more details, please visit the link below.",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.2824627+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "power:ppac",
+        "sourceId": "power",
+        "name": "Power Platform",
+        "subtitle": "Power Apps & Dynamics 365",
+        "state": "clear",
+        "reportedStatus": "Available",
+        "title": "",
+        "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
+        "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
+        "updatedAt": "2026-12-05T16:22:00.2188832+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "latest": {
-    "checkedAt": "2026-12-05T15:21:39.246Z",
+    "checkedAt": "2026-12-05T16:22:03.423Z",
     "sources": [
       {
         "sourceId": "business",
@@ -214,7 +214,7 @@
       },
       {
         "sourceId": "consumer",
-        "ok": false
+        "ok": true
       },
       {
         "sourceId": "azure",
@@ -236,19 +236,148 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
         "upstreamId": "c07eb1a6-9b09-40fc-aa33-91b8638fb931",
-        "updatedAt": "2026-12-05T15:21:00.1714587+00:00",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
+        "updatedAt": "2026-12-05T16:22:00.6729116+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
-        "key": "consumer",
+        "key": "consumer:M365Consumer",
         "sourceId": "consumer",
-        "name": "Microsoft 365 Personal",
+        "name": "Microsoft 365 (Consumer)",
         "subtitle": "Outlook, OneDrive & more",
-        "state": "unknown",
-        "title": "Status source unavailable",
-        "message": "The latest public status could not be retrieved. This does not confirm an outage.",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977611+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:CopilotConsumer",
+        "sourceId": "consumer",
+        "name": "Microsoft Copilot",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977624+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:ConsumerList",
+        "sourceId": "consumer",
+        "name": "Microsoft Lists",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977625+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:TeamsforLife",
+        "sourceId": "consumer",
+        "name": "Microsoft Teams Free",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977626+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:microsofttodo",
+        "sourceId": "consumer",
+        "name": "Microsoft To-Do",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977626+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:Whiteboard",
+        "sourceId": "consumer",
+        "name": "Microsoft Whiteboard",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977627+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:OfficeOnlineConsumer",
+        "sourceId": "consumer",
+        "name": "Office for the web (Consumer)",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977628+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:OneDriveConsumer",
+        "sourceId": "consumer",
+        "name": "OneDrive",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977628+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:Outlook.com",
+        "sourceId": "consumer",
+        "name": "Outlook.com",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977629+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
+        "sourceUrl": "https://status.cloud.microsoft/"
+      },
+      {
+        "key": "consumer:YourPhone",
+        "sourceId": "consumer",
+        "name": "Phone Link",
+        "subtitle": "Outlook, OneDrive & more",
+        "state": "clear",
+        "reportedStatus": "Operational",
+        "title": "",
+        "message": "",
+        "upstreamId": null,
+        "updatedAt": "2026-12-05T16:22:00.1977629+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -261,8 +390,8 @@
         "title": "null",
         "message": "No Azure issues detected at this time. For more details, please visit the link below.",
         "upstreamId": null,
-        "updatedAt": "2026-12-05T15:21:00.7012123+00:00",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
+        "updatedAt": "2026-12-05T16:22:00.2824627+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -275,8 +404,8 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-05T15:21:00.1631128+00:00",
-        "checkedAt": "2026-12-05T15:21:39.246Z",
+        "updatedAt": "2026-12-05T16:22:00.2188832+00:00",
+        "checkedAt": "2026-12-05T16:22:03.423Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
@@ -37365,6 +37494,76 @@
           "key": "consumer",
           "sourceId": "consumer",
           "state": "unknown"
+        },
+        {
+          "key": "azure:azure",
+          "sourceId": "azure",
+          "state": "clear"
+        },
+        {
+          "key": "power:ppac",
+          "sourceId": "power",
+          "state": "clear"
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-05T16:22:03.423Z",
+      "services": [
+        {
+          "key": "business:mac",
+          "sourceId": "business",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:M365Consumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:CopilotConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:ConsumerList",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:TeamsforLife",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:microsofttodo",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Whiteboard",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OfficeOnlineConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OneDriveConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Outlook.com",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:YourPhone",
+          "sourceId": "consumer",
+          "state": "clear"
         },
         {
           "key": "azure:azure",
