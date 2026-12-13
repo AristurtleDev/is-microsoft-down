@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-11-13T17:37:34.949Z",
   "current": {
-    "checkedAt": "2026-12-13T21:23:27.157Z",
+    "checkedAt": "2026-12-13T22:23:30.352Z",
     "sources": [
       {
         "sourceId": "business",
@@ -31,8 +31,8 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
         "upstreamId": "c07eb1a6-9b09-40fc-aa33-91b8638fb931",
-        "updatedAt": "2026-12-13T21:23:00.8769813+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8700606+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -45,8 +45,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213175+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409065+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -59,8 +59,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213188+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409074+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -73,8 +73,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213188+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409075+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -87,8 +87,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213189+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409076+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -101,8 +101,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.521319+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409077+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -115,8 +115,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.521319+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409077+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -129,8 +129,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213191+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409078+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -143,8 +143,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213192+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409079+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -157,8 +157,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213193+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409079+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -171,8 +171,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213193+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.840908+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -183,10 +183,10 @@
         "state": "disruption",
         "reportedStatus": "Service degradation",
         "title": "null",
-        "message": "What happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent, is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event, though we have identified indications of memory corruption within the agent. Based on the timing of the issue and a drop in new failures after we paused deployments, the failures appear linked to a recent software or configuration change. We have not yet confirmed the specific change or underlying root cause, and our investigation is ongoing.\n\nMitigation and recovery\n\nSince pausing deployment activity across our standard deployment systems, we have confirmed that the rate of new server failures has stabilized, limiting further impact.\n\nWe have also made progress validating our recovery procedure, which clears the affected Host Agent's internal state, restarts the agent, and resets the health status of the underlying server. This procedure has successfully restored several affected servers, which have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure.\n\nWe are beginning to observe early signs of recovery, including a reduction in Azure SQL Database I/O errors. However, recovery is not yet widespread, and some storage resources and dependent services remain unavailable.\n\nNext steps\n\nOur immediate priority is scaling the validated recovery procedure while continuing to investigate the underlying cause of the Host Agent failures.\n\nAlthough we have made progress, we do not yet have a reliable estimate for full service restoration. We expect to gain greater confidence in the recovery timeline as we validate the procedure across more affected infrastructure. We will continue to share updates as recovery progresses.",
+        "message": "What happened? \n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational. Based on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.\n\nMitigation and recovery\n\nAs a precaution, we paused deployment activity across our standard deployment systems to limit further impact while investigating the cause. Following this action, we confirmed that the rate of new server failures has stabilized. We have validated a recovery procedure that clears the affected Host Agent's internal state, restarts the agent, and resets the health status of the underlying server. This procedure has successfully restored several affected servers without requiring a full server reboot. These servers have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.\n\nWe are seeing incremental recovery, with some customers already experiencing improvements. We have also observed early signs of recovery in dependent services, including a reduction in Azure SQL Database I/O errors. However, recovery is not yet widespread, and some storage resources and dependent Azure services remain unavailable.\n\nWe currently estimate that full recovery across all affected customers will take at least three hours. This remains a preliminary estimate, not a confirmed restoration time. Individual recovery timelines will vary depending on the affected infrastructure, and some customers may recover sooner. We will continue to reassess this estimate as recovery progresses.\n\nOptions for customers experiencing continued impact\n\nWhile Microsoft continues recovery efforts, customers with existing redundancy and disaster recovery configurations may have options to restore availability before their affected infrastructure is fully recovered. These options depend on how storage accounts and applications are configured, as well as the health of the regions, availability zones, and dependent services involved.\n\nRegional failover using geo-redundant storage (GRS)\n\nCustomers whose storage accounts are configured with supported geo-redundancy options, including GRS, GZRS, RA-GRS, or RA-GZRS, may be able to initiate a customer-managed failover to their paired secondary region.\n\nHowever, because this incident affects multiple Azure regions, some secondary regions are also experiencing disruption. Before initiating failover, customers should verify that their secondary region and required dependent services are healthy and that their storage account supports the operation. An unplanned failover can result in data loss because replication between regions is asynchronous. Customers should review their last synchronization time, recovery requirements, and potential consequences before proceeding.\n\nFor instructions and important considerations, see:\n\nInitiate a storage account failover – Azure Storage\n\nAzure Storage disaster recovery planning and failover\n\nAvailability zone resilience using zone-redundant storage (ZRS)\n\nCustomers using ZRS benefit from synchronous replication across multiple availability zones within a region. Azure Storage is designed to maintain access to data when an individual availability zone becomes unavailable, without requiring customers to manually fail over the storage account between zones. For applications deployed across availability zones, customers may also be able to redirect application traffic or recover workloads in a healthy zone, provided their application architecture and dependent resources support this.\n\nZRS itself does not provide a customer-initiated storage-account failover to a selected availability zone. Customers should verify the health of their workload's target zone and dependencies before taking action.\n\nFor more information, see Data redundancy – Azure Storage.\n\nImportant considerations before failover\n\nOur assessment of regional impact indicates that several Azure paired regions are also experiencing storage failures. This means failover may not improve availability in every case.\n\nCustomers considering failover should:\n\nConfirm that their intended secondary region or availability zone is not experiencing relevant service impact.\n\nVerify that their storage account, application, and dependent services support the intended recovery operation.\n\nConsider the potential for data loss or application inconsistency during an unplanned regional failover.\n\nValidate application connectivity and functionality after any recovery action.\n\nWe recommend checking the Azure Status page and Azure Service Health for the latest available information before making changes.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are working to apply the validated recovery procedure across affected infrastructure in parallel, while monitoring server health, storage availability, and recovery of dependent Azure services.\n\nWe will continue to provide updates on recovery progress, affected regions, and any changes to our estimated recovery timeline as we gain greater confidence in the effectiveness and pace of mitigation.",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:21:12.7274499+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:08:52.9475701+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -199,14 +199,14 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-13T21:23:00.5576951+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.5488588+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "latest": {
-    "checkedAt": "2026-12-13T21:23:27.157Z",
+    "checkedAt": "2026-12-13T22:23:30.352Z",
     "sources": [
       {
         "sourceId": "business",
@@ -236,8 +236,8 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
         "upstreamId": "c07eb1a6-9b09-40fc-aa33-91b8638fb931",
-        "updatedAt": "2026-12-13T21:23:00.8769813+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8700606+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -250,8 +250,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213175+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409065+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -264,8 +264,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213188+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409074+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -278,8 +278,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213188+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409075+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -292,8 +292,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213189+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409076+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -306,8 +306,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.521319+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409077+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -320,8 +320,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.521319+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409077+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -334,8 +334,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213191+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409078+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -348,8 +348,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213192+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409079+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -362,8 +362,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213193+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.8409079+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -376,8 +376,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:23:00.5213193+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.840908+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -388,10 +388,10 @@
         "state": "disruption",
         "reportedStatus": "Service degradation",
         "title": "null",
-        "message": "What happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent, is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event, though we have identified indications of memory corruption within the agent. Based on the timing of the issue and a drop in new failures after we paused deployments, the failures appear linked to a recent software or configuration change. We have not yet confirmed the specific change or underlying root cause, and our investigation is ongoing.\n\nMitigation and recovery\n\nSince pausing deployment activity across our standard deployment systems, we have confirmed that the rate of new server failures has stabilized, limiting further impact.\n\nWe have also made progress validating our recovery procedure, which clears the affected Host Agent's internal state, restarts the agent, and resets the health status of the underlying server. This procedure has successfully restored several affected servers, which have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure.\n\nWe are beginning to observe early signs of recovery, including a reduction in Azure SQL Database I/O errors. However, recovery is not yet widespread, and some storage resources and dependent services remain unavailable.\n\nNext steps\n\nOur immediate priority is scaling the validated recovery procedure while continuing to investigate the underlying cause of the Host Agent failures.\n\nAlthough we have made progress, we do not yet have a reliable estimate for full service restoration. We expect to gain greater confidence in the recovery timeline as we validate the procedure across more affected infrastructure. We will continue to share updates as recovery progresses.",
+        "message": "What happened? \n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational. Based on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.\n\nMitigation and recovery\n\nAs a precaution, we paused deployment activity across our standard deployment systems to limit further impact while investigating the cause. Following this action, we confirmed that the rate of new server failures has stabilized. We have validated a recovery procedure that clears the affected Host Agent's internal state, restarts the agent, and resets the health status of the underlying server. This procedure has successfully restored several affected servers without requiring a full server reboot. These servers have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.\n\nWe are seeing incremental recovery, with some customers already experiencing improvements. We have also observed early signs of recovery in dependent services, including a reduction in Azure SQL Database I/O errors. However, recovery is not yet widespread, and some storage resources and dependent Azure services remain unavailable.\n\nWe currently estimate that full recovery across all affected customers will take at least three hours. This remains a preliminary estimate, not a confirmed restoration time. Individual recovery timelines will vary depending on the affected infrastructure, and some customers may recover sooner. We will continue to reassess this estimate as recovery progresses.\n\nOptions for customers experiencing continued impact\n\nWhile Microsoft continues recovery efforts, customers with existing redundancy and disaster recovery configurations may have options to restore availability before their affected infrastructure is fully recovered. These options depend on how storage accounts and applications are configured, as well as the health of the regions, availability zones, and dependent services involved.\n\nRegional failover using geo-redundant storage (GRS)\n\nCustomers whose storage accounts are configured with supported geo-redundancy options, including GRS, GZRS, RA-GRS, or RA-GZRS, may be able to initiate a customer-managed failover to their paired secondary region.\n\nHowever, because this incident affects multiple Azure regions, some secondary regions are also experiencing disruption. Before initiating failover, customers should verify that their secondary region and required dependent services are healthy and that their storage account supports the operation. An unplanned failover can result in data loss because replication between regions is asynchronous. Customers should review their last synchronization time, recovery requirements, and potential consequences before proceeding.\n\nFor instructions and important considerations, see:\n\nInitiate a storage account failover – Azure Storage\n\nAzure Storage disaster recovery planning and failover\n\nAvailability zone resilience using zone-redundant storage (ZRS)\n\nCustomers using ZRS benefit from synchronous replication across multiple availability zones within a region. Azure Storage is designed to maintain access to data when an individual availability zone becomes unavailable, without requiring customers to manually fail over the storage account between zones. For applications deployed across availability zones, customers may also be able to redirect application traffic or recover workloads in a healthy zone, provided their application architecture and dependent resources support this.\n\nZRS itself does not provide a customer-initiated storage-account failover to a selected availability zone. Customers should verify the health of their workload's target zone and dependencies before taking action.\n\nFor more information, see Data redundancy – Azure Storage.\n\nImportant considerations before failover\n\nOur assessment of regional impact indicates that several Azure paired regions are also experiencing storage failures. This means failover may not improve availability in every case.\n\nCustomers considering failover should:\n\nConfirm that their intended secondary region or availability zone is not experiencing relevant service impact.\n\nVerify that their storage account, application, and dependent services support the intended recovery operation.\n\nConsider the potential for data loss or application inconsistency during an unplanned regional failover.\n\nValidate application connectivity and functionality after any recovery action.\n\nWe recommend checking the Azure Status page and Azure Service Health for the latest available information before making changes.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are working to apply the validated recovery procedure across affected infrastructure in parallel, while monitoring server health, storage availability, and recovery of dependent Azure services.\n\nWe will continue to provide updates on recovery progress, affected regions, and any changes to our estimated recovery timeline as we gain greater confidence in the effectiveness and pace of mitigation.",
         "upstreamId": null,
-        "updatedAt": "2026-12-13T21:21:12.7274499+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:08:52.9475701+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -404,13 +404,29 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-13T21:23:00.5576951+00:00",
-        "checkedAt": "2026-12-13T21:23:27.157Z",
+        "updatedAt": "2026-12-13T22:23:00.5488588+00:00",
+        "checkedAt": "2026-12-13T22:23:30.352Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "events": [
+    {
+      "key": "azure:azure",
+      "sourceId": "azure",
+      "name": "Azure",
+      "subtitle": "Cloud infrastructure",
+      "state": "disruption",
+      "reportedStatus": "Service degradation",
+      "title": "null",
+      "message": "What happened? \n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational. Based on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.\n\nMitigation and recovery\n\nAs a precaution, we paused deployment activity across our standard deployment systems to limit further impact while investigating the cause. Following this action, we confirmed that the rate of new server failures has stabilized. We have validated a recovery procedure that clears the affected Host Agent's internal state, restarts the agent, and resets the health status of the underlying server. This procedure has successfully restored several affected servers without requiring a full server reboot. These servers have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.\n\nWe are seeing incremental recovery, with some customers already experiencing improvements. We have also observed early signs of recovery in dependent services, including a reduction in Azure SQL Database I/O errors. However, recovery is not yet widespread, and some storage resources and dependent Azure services remain unavailable.\n\nWe currently estimate that full recovery across all affected customers will take at least three hours. This remains a preliminary estimate, not a confirmed restoration time. Individual recovery timelines will vary depending on the affected infrastructure, and some customers may recover sooner. We will continue to reassess this estimate as recovery progresses.\n\nOptions for customers experiencing continued impact\n\nWhile Microsoft continues recovery efforts, customers with existing redundancy and disaster recovery configurations may have options to restore availability before their affected infrastructure is fully recovered. These options depend on how storage accounts and applications are configured, as well as the health of the regions, availability zones, and dependent services involved.\n\nRegional failover using geo-redundant storage (GRS)\n\nCustomers whose storage accounts are configured with supported geo-redundancy options, including GRS, GZRS, RA-GRS, or RA-GZRS, may be able to initiate a customer-managed failover to their paired secondary region.\n\nHowever, because this incident affects multiple Azure regions, some secondary regions are also experiencing disruption. Before initiating failover, customers should verify that their secondary region and required dependent services are healthy and that their storage account supports the operation. An unplanned failover can result in data loss because replication between regions is asynchronous. Customers should review their last synchronization time, recovery requirements, and potential consequences before proceeding.\n\nFor instructions and important considerations, see:\n\nInitiate a storage account failover – Azure Storage\n\nAzure Storage disaster recovery planning and failover\n\nAvailability zone resilience using zone-redundant storage (ZRS)\n\nCustomers using ZRS benefit from synchronous replication across multiple availability zones within a region. Azure Storage is designed to maintain access to data when an individual availability zone becomes unavailable, without requiring customers to manually fail over the storage account between zones. For applications deployed across availability zones, customers may also be able to redirect application traffic or recover workloads in a healthy zone, provided their application architecture and dependent resources support this.\n\nZRS itself does not provide a customer-initiated storage-account failover to a selected availability zone. Customers should verify the health of their workload's target zone and dependencies before taking action.\n\nFor more information, see Data redundancy – Azure Storage.\n\nImportant considerations before failover\n\nOur assessment of regional impact indicates that several Azure paired regions are also experiencing storage failures. This means failover may not improve availability in every case.\n\nCustomers considering failover should:\n\nConfirm that their intended secondary region or availability zone is not experiencing relevant service impact.\n\nVerify that their storage account, application, and dependent services support the intended recovery operation.\n\nConsider the potential for data loss or application inconsistency during an unplanned regional failover.\n\nValidate application connectivity and functionality after any recovery action.\n\nWe recommend checking the Azure Status page and Azure Service Health for the latest available information before making changes.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are working to apply the validated recovery procedure across affected infrastructure in parallel, while monitoring server health, storage availability, and recovery of dependent Azure services.\n\nWe will continue to provide updates on recovery progress, affected regions, and any changes to our estimated recovery timeline as we gain greater confidence in the effectiveness and pace of mitigation.",
+      "upstreamId": null,
+      "updatedAt": "2026-12-13T22:08:52.9475701+00:00",
+      "checkedAt": "2026-12-13T22:23:30.352Z",
+      "sourceUrl": "https://status.cloud.microsoft/",
+      "observedAt": "2026-12-13T22:23:30.352Z",
+      "kind": "update"
+    },
     {
       "key": "azure:azure",
       "sourceId": "azure",
@@ -51430,6 +51446,76 @@
     },
     {
       "checkedAt": "2026-12-13T21:23:27.157Z",
+      "services": [
+        {
+          "key": "business:mac",
+          "sourceId": "business",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:M365Consumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:CopilotConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:ConsumerList",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:TeamsforLife",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:microsofttodo",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Whiteboard",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OfficeOnlineConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OneDriveConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Outlook.com",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:YourPhone",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "azure:azure",
+          "sourceId": "azure",
+          "state": "disruption"
+        },
+        {
+          "key": "power:ppac",
+          "sourceId": "power",
+          "state": "clear"
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-13T22:23:30.352Z",
       "services": [
         {
           "key": "business:mac",
