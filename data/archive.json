@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-11-13T17:37:34.949Z",
   "current": {
-    "checkedAt": "2026-12-14T17:24:46.419Z",
+    "checkedAt": "2026-12-14T18:28:11.040Z",
     "sources": [
       {
         "sourceId": "business",
@@ -26,13 +26,13 @@
         "sourceId": "business",
         "name": "Microsoft 365",
         "subtitle": "Business & enterprise",
-        "state": "disruption",
-        "reportedStatus": "Service degradation",
-        "title": "Some users may be unable to access multiple Microsoft 365 services",
-        "message": "Title: Some users may be unable to access multiple Microsoft 365 services \n\nUser impact: Users may be unable to access multiple Microsoft 365 services.\n\nMore info: Users able to access Microsoft 365 services, may experience issues with various functionalities. \n\nImpacted services include, but are not limited to:\n\n- SharePoint Online and OneDrive for Business\n\nUsers may experience errors or delays accessing SharePoint sites, files or document libraries.\n\n- Office for the Web\n\nUsers may be unable to open or access Office documents through web-based applications, or may experience errors when loading them.\n\n- Microsoft 365 admin center\n\nUsers may be unable to access the Microsoft 365 admin center.\n\n- Microsoft Teams\n\nUsers could experience failures loading chats, accessing meetings or retrieving content if dependent services are affected.\n\n- Microsoft Defender for Office 365\n\nUsers may encounter delays of over 2 hours for data in Threat Explorer and Advanced Hunting within Microsoft Defender for Office 365.\n\n- Microsoft Graph \n\nUsers or applications may experience failures or delays when connecting to Microsoft Graph endpoints, potentially preventing applications from retrieving or updating Microsoft 365 data.\n\nCurrent status: We've rerouted requests to alternate infrastructure and telemetry is showing recovery. We’re monitoring for an extended period of time to confirm full remediation, and we will take additional actions to mitigate impact if required.\n\nScope of impact: The majority of reports have been from the Europe region, however, the scope of the issue is still under investigation. This information may be updated as our investigation continues.\n\nRoot cause: An Azure DNS network level issue in West Europe resulted in impact to multiple Microsoft 365 services.\n\nNext update by: Monday, December 14, 2026, at 6:30 PM UTC",
-        "upstreamId": "20fdcee2-ca03-4d4f-86dc-8e2a19599630",
-        "updatedAt": "2026-12-14T16:42:14+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "state": "clear",
+        "reportedStatus": "Available",
+        "title": "",
+        "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
+        "upstreamId": "55b5ed48-149a-4fb9-b6d6-d0dafc3e59aa",
+        "updatedAt": "2026-12-14T18:28:00.6144742+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -45,8 +45,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897258+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157604+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -59,8 +59,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897271+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157618+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -73,8 +73,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897272+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157619+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -87,8 +87,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897273+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.215762+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -101,8 +101,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897273+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157621+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -115,8 +115,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897274+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157622+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -129,8 +129,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897275+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157623+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -143,8 +143,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897275+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157624+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -157,8 +157,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897276+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157625+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -171,8 +171,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897277+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157626+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -185,8 +185,8 @@
         "title": "null",
         "message": "No Azure issues detected at this time. For more details, please visit the link below.",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.8295671+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.9499497+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -199,14 +199,14 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-14T17:24:00.6107717+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.7243005+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "latest": {
-    "checkedAt": "2026-12-14T17:24:46.419Z",
+    "checkedAt": "2026-12-14T18:28:11.040Z",
     "sources": [
       {
         "sourceId": "business",
@@ -231,13 +231,13 @@
         "sourceId": "business",
         "name": "Microsoft 365",
         "subtitle": "Business & enterprise",
-        "state": "disruption",
-        "reportedStatus": "Service degradation",
-        "title": "Some users may be unable to access multiple Microsoft 365 services",
-        "message": "Title: Some users may be unable to access multiple Microsoft 365 services \n\nUser impact: Users may be unable to access multiple Microsoft 365 services.\n\nMore info: Users able to access Microsoft 365 services, may experience issues with various functionalities. \n\nImpacted services include, but are not limited to:\n\n- SharePoint Online and OneDrive for Business\n\nUsers may experience errors or delays accessing SharePoint sites, files or document libraries.\n\n- Office for the Web\n\nUsers may be unable to open or access Office documents through web-based applications, or may experience errors when loading them.\n\n- Microsoft 365 admin center\n\nUsers may be unable to access the Microsoft 365 admin center.\n\n- Microsoft Teams\n\nUsers could experience failures loading chats, accessing meetings or retrieving content if dependent services are affected.\n\n- Microsoft Defender for Office 365\n\nUsers may encounter delays of over 2 hours for data in Threat Explorer and Advanced Hunting within Microsoft Defender for Office 365.\n\n- Microsoft Graph \n\nUsers or applications may experience failures or delays when connecting to Microsoft Graph endpoints, potentially preventing applications from retrieving or updating Microsoft 365 data.\n\nCurrent status: We've rerouted requests to alternate infrastructure and telemetry is showing recovery. We’re monitoring for an extended period of time to confirm full remediation, and we will take additional actions to mitigate impact if required.\n\nScope of impact: The majority of reports have been from the Europe region, however, the scope of the issue is still under investigation. This information may be updated as our investigation continues.\n\nRoot cause: An Azure DNS network level issue in West Europe resulted in impact to multiple Microsoft 365 services.\n\nNext update by: Monday, December 14, 2026, at 6:30 PM UTC",
-        "upstreamId": "20fdcee2-ca03-4d4f-86dc-8e2a19599630",
-        "updatedAt": "2026-12-14T16:42:14+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "state": "clear",
+        "reportedStatus": "Available",
+        "title": "",
+        "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
+        "upstreamId": "55b5ed48-149a-4fb9-b6d6-d0dafc3e59aa",
+        "updatedAt": "2026-12-14T18:28:00.6144742+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -250,8 +250,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897258+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157604+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -264,8 +264,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897271+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157618+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -278,8 +278,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897272+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157619+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -292,8 +292,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897273+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.215762+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -306,8 +306,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897273+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157621+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -320,8 +320,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897274+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157622+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -334,8 +334,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897275+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157623+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -348,8 +348,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897275+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157624+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -362,8 +362,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897276+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157625+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -376,8 +376,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.5897277+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.2157626+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -390,8 +390,8 @@
         "title": "null",
         "message": "No Azure issues detected at this time. For more details, please visit the link below.",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T17:24:00.8295671+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.9499497+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -404,13 +404,29 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-14T17:24:00.6107717+00:00",
-        "checkedAt": "2026-12-14T17:24:46.419Z",
+        "updatedAt": "2026-12-14T18:28:00.7243005+00:00",
+        "checkedAt": "2026-12-14T18:28:11.040Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "events": [
+    {
+      "key": "business:mac",
+      "sourceId": "business",
+      "name": "Microsoft 365",
+      "subtitle": "Business & enterprise",
+      "state": "clear",
+      "reportedStatus": "Available",
+      "title": "",
+      "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
+      "upstreamId": "55b5ed48-149a-4fb9-b6d6-d0dafc3e59aa",
+      "updatedAt": "2026-12-14T18:28:00.6144742+00:00",
+      "checkedAt": "2026-12-14T18:28:11.040Z",
+      "sourceUrl": "https://status.cloud.microsoft/",
+      "observedAt": "2026-12-14T18:28:11.040Z",
+      "kind": "cleared"
+    },
     {
       "key": "business:mac",
       "sourceId": "business",
@@ -52979,6 +52995,76 @@
           "key": "business:mac",
           "sourceId": "business",
           "state": "disruption"
+        },
+        {
+          "key": "consumer:M365Consumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:CopilotConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:ConsumerList",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:TeamsforLife",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:microsofttodo",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Whiteboard",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OfficeOnlineConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OneDriveConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Outlook.com",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:YourPhone",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "azure:azure",
+          "sourceId": "azure",
+          "state": "clear"
+        },
+        {
+          "key": "power:ppac",
+          "sourceId": "power",
+          "state": "clear"
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-14T18:28:11.040Z",
+      "services": [
+        {
+          "key": "business:mac",
+          "sourceId": "business",
+          "state": "clear"
         },
         {
           "key": "consumer:M365Consumer",
