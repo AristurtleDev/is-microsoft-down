@@ -1,7 +1,7 @@
 {
   "startedAt": "2026-11-13T17:37:34.949Z",
   "current": {
-    "checkedAt": "2026-12-14T03:33:30.233Z",
+    "checkedAt": "2026-12-14T04:31:54.613Z",
     "sources": [
       {
         "sourceId": "business",
@@ -31,8 +31,8 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
         "upstreamId": "c07eb1a6-9b09-40fc-aa33-91b8638fb931",
-        "updatedAt": "2026-12-14T03:33:00.5484614+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:01.0551275+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -45,8 +45,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657551+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377354+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -59,8 +59,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657562+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377364+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -73,8 +73,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657563+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377365+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -87,8 +87,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657564+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377366+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -101,8 +101,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657565+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377366+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -115,8 +115,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657566+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377367+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -129,8 +129,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657566+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377368+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -143,8 +143,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657567+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377368+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -157,8 +157,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657568+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377369+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -171,8 +171,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657569+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.437737+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -183,10 +183,10 @@
         "state": "disruption",
         "reportedStatus": "Service degradation",
         "title": "null",
-        "message": "What happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational.\n\nBased on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.\n\nMitigation and recovery\n\nWe continue to observe strong recovery across impacted regions and services, following the broad application of our automated recovery procedure. The activity responsible for triggering the issue has been identified and stopped, and the recovery procedure has now been applied across the impacted storage infrastructure.\n\nAzure Database for PostgreSQL has largely recovered, while SQL DB, Cosmos DB, and other dependent services continue to report strong improvements in availability. A tail of resources may require additional recovery time or intervention before full mitigation is declared.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.\n\nWe will continue to provide more updates on overall recovery status or as events warrant.",
+        "message": "Current Status\n\nOver 99.99% of impacted VMs reported as recovered.\n\nAzure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from storage-related errors, although some database availability issues remain under investigation. Other dependent services are also showing strong signs of recovery as confirmed by internal telemetry and customer reports.\n\nA tail of resources may require additional recovery time or intervention before full mitigation is declared. Engineering teams continue targeted remediation and additional recovery passes for the remaining affected storage resources, while monitoring dependent services for residual customer impact.\n\nWhat happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.\n\nWe will continue to provide more updates on overall recovery status or as events warrant.",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T02:40:06.3479708+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:21:54.6391938+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -199,14 +199,14 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-14T03:33:00.5327685+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.1433433+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "latest": {
-    "checkedAt": "2026-12-14T03:33:30.233Z",
+    "checkedAt": "2026-12-14T04:31:54.613Z",
     "sources": [
       {
         "sourceId": "business",
@@ -236,8 +236,8 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
         "upstreamId": "c07eb1a6-9b09-40fc-aa33-91b8638fb931",
-        "updatedAt": "2026-12-14T03:33:00.5484614+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:01.0551275+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -250,8 +250,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657551+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377354+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -264,8 +264,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657562+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377364+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -278,8 +278,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657563+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377365+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -292,8 +292,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657564+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377366+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -306,8 +306,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657565+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377366+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -320,8 +320,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657566+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377367+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -334,8 +334,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657566+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377368+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -348,8 +348,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657567+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377368+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -362,8 +362,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657568+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.4377369+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -376,8 +376,8 @@
         "title": "",
         "message": "",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T03:33:00.8657569+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.437737+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -388,10 +388,10 @@
         "state": "disruption",
         "reportedStatus": "Service degradation",
         "title": "null",
-        "message": "What happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nWhat we currently understand\n\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\n\nOur initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational.\n\nBased on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.\n\nMitigation and recovery\n\nWe continue to observe strong recovery across impacted regions and services, following the broad application of our automated recovery procedure. The activity responsible for triggering the issue has been identified and stopped, and the recovery procedure has now been applied across the impacted storage infrastructure.\n\nAzure Database for PostgreSQL has largely recovered, while SQL DB, Cosmos DB, and other dependent services continue to report strong improvements in availability. A tail of resources may require additional recovery time or intervention before full mitigation is declared.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.\n\nWe will continue to provide more updates on overall recovery status or as events warrant.",
+        "message": "Current Status\n\nOver 99.99% of impacted VMs reported as recovered.\n\nAzure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from storage-related errors, although some database availability issues remain under investigation. Other dependent services are also showing strong signs of recovery as confirmed by internal telemetry and customer reports.\n\nA tail of resources may require additional recovery time or intervention before full mitigation is declared. Engineering teams continue targeted remediation and additional recovery passes for the remaining affected storage resources, while monitoring dependent services for residual customer impact.\n\nWhat happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.\n\nWe will continue to provide more updates on overall recovery status or as events warrant.",
         "upstreamId": null,
-        "updatedAt": "2026-12-14T02:40:06.3479708+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:21:54.6391938+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       },
       {
@@ -404,13 +404,29 @@
         "title": "",
         "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
         "upstreamId": "9b80edb9-2bb5-47fa-a1d3-8b53dbe65be1",
-        "updatedAt": "2026-12-14T03:33:00.5327685+00:00",
-        "checkedAt": "2026-12-14T03:33:30.233Z",
+        "updatedAt": "2026-12-14T04:31:00.1433433+00:00",
+        "checkedAt": "2026-12-14T04:31:54.613Z",
         "sourceUrl": "https://status.cloud.microsoft/"
       }
     ]
   },
   "events": [
+    {
+      "key": "azure:azure",
+      "sourceId": "azure",
+      "name": "Azure",
+      "subtitle": "Cloud infrastructure",
+      "state": "disruption",
+      "reportedStatus": "Service degradation",
+      "title": "null",
+      "message": "Current Status\n\nOver 99.99% of impacted VMs reported as recovered.\n\nAzure Database for PostgreSQL and MySQL have recovered, while Cosmos DB has recovered from the underlying storage impact. SQL DB is also nearing recovery from storage-related errors, although some database availability issues remain under investigation. Other dependent services are also showing strong signs of recovery as confirmed by internal telemetry and customer reports.\n\nA tail of resources may require additional recovery time or intervention before full mitigation is declared. Engineering teams continue targeted remediation and additional recovery passes for the remaining affected storage resources, while monitoring dependent services for residual customer impact.\n\nWhat happened\n\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\n\nNext steps\n\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\n\nWe are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.\n\nWe will continue to provide more updates on overall recovery status or as events warrant.",
+      "upstreamId": null,
+      "updatedAt": "2026-12-14T04:21:54.6391938+00:00",
+      "checkedAt": "2026-12-14T04:31:54.613Z",
+      "sourceUrl": "https://status.cloud.microsoft/",
+      "observedAt": "2026-12-14T04:31:54.613Z",
+      "kind": "update"
+    },
     {
       "key": "azure:azure",
       "sourceId": "azure",
@@ -51930,6 +51946,76 @@
     },
     {
       "checkedAt": "2026-12-14T03:33:30.233Z",
+      "services": [
+        {
+          "key": "business:mac",
+          "sourceId": "business",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:M365Consumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:CopilotConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:ConsumerList",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:TeamsforLife",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:microsofttodo",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Whiteboard",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OfficeOnlineConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:OneDriveConsumer",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:Outlook.com",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "consumer:YourPhone",
+          "sourceId": "consumer",
+          "state": "clear"
+        },
+        {
+          "key": "azure:azure",
+          "sourceId": "azure",
+          "state": "disruption"
+        },
+        {
+          "key": "power:ppac",
+          "sourceId": "power",
+          "state": "clear"
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-14T04:31:54.613Z",
       "services": [
         {
           "key": "business:mac",
